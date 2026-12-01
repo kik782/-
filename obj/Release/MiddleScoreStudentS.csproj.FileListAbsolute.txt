@@ -1,0 +1,15 @@
+D:\Praktika\MiddleScoreStudentS\bin\Release\MiddleScoreStudentS.exe.config
+D:\Praktika\MiddleScoreStudentS\bin\Release\MiddleScoreStudentS.exe
+D:\Praktika\MiddleScoreStudentS\bin\Release\MiddleScoreStudentS.pdb
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.csproj.AssemblyReference.cache
+D:\Praktika\MiddleScoreStudentS\obj\Release\MainWindow.g.cs
+D:\Praktika\MiddleScoreStudentS\obj\Release\App.g.cs
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS_MarkupCompile.cache
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS_MarkupCompile.lref
+D:\Praktika\MiddleScoreStudentS\obj\Release\MainWindow.baml
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.g.resources
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.Properties.Resources.resources
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.csproj.GenerateResource.cache
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.csproj.CoreCompileInputs.cache
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.exe
+D:\Praktika\MiddleScoreStudentS\obj\Release\MiddleScoreStudentS.pdb
